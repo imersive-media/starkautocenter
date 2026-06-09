@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" hassounds="1" appversion="7.1.12" apprev="21036">
+  <panorama id="node1">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="4500" overlap="1" width="4500" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="4500" width="4500" preload="0"/>
+      <level predecode="0" height="2250" width="2250" preload="0"/>
+      <level predecode="0" height="1125" width="1125" preload="0"/>
+      <level predecode="0" height="562" width="562" preload="0"/>
+      <level predecode="1" height="281" width="281" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="-5.65183" tilt="-33.2051" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="" nodeid="node1" copyright="" title="Vista Aérea" tags="VALIDO" longitude="" datetime="28/05/2026 11:06" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Fachada" id="Point01" pan="-7.66" tilt="-30.24" description="" url="{node2}" skinid="ht_stark_intro" target="3.4/3.9/127.7"/>
+      <hotspot title="" id="info_paes" pan="-275.9" tilt="-4.02" description="" url="" skinid="ht_stark_ref_access" target="_blank"/>
+      <hotspot title="" id="info_salim" pan="-107.49" tilt="-2.56" description="" url="" skinid="ht_stark_ref_access" target="_blank"/>
+      <hotspot title="" id="info_radial" pan="-58.36" tilt="-2.53" description="" url="" skinid="ht_url" target="_blank"/>
+      <hotspot title="" id="info_estado" pan="-236.86" tilt="-1.4" description="" url="" skinid="ht_url" target="_blank"/>
+    </hotspots>
+    <media>
+      <sound startmutedmobile="0" field="90.000" id="audio_ambiente" loop="-1" mode="2" level="0.300" pansize="10.000" pan="-347.790" ambientlevel="0.000" tilt="-4.690" tiltsize="10.000" nodechangekeep="1">
+        <source mono="0" url="media/som_ambiente.mp3"/>
+      </sound>
+    </media>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="4.08679" tilt="0.792816" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node2" copyright="" title="Fachada" tags="VALIDO" longitude="" datetime="14/04/2026 15:21" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Vista Aérea" id="Point01" pan="-186.04" tilt="45.18" description="" url="{node1}" skinid="ht_stark_nav" target="-6.8/-38.3/135.0"/>
+      <hotspot title="Entrada Oficina" id="Point02" pan="-348.67" tilt="0.96" description="" url="{node3}" skinid="ht_stark_nav" target="-34.1/2.0/135.0"/>
+      <hotspot title="Entrada Oficina" id="Point03" pan="-15.35" tilt="0.79" description="" url="{node4}" skinid="ht_stark_nav" target="-32.0/0.7/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="0" tilt="0" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node3" copyright="" title="Entrada Oficina" tags="3-Panoramicas" longitude="" datetime="14/04/2026 15:23" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Fachada" id="Point01" pan="-203.24" tilt="-1.03" description="" url="{node2}" skinid="ht_stark_nav" target="-170.9/1.3/138.1"/>
+      <hotspot title="Oficina" id="Point02" pan="-62.44" tilt="-2.29" description="" url="{node5}" skinid="ht_stark_nav" target="0.0/0.0/135.0"/>
+      <hotspot title="Entrada Oficina" id="Point03" pan="-124.14" tilt="0.34" description="" url="{node4}" skinid="ht_stark_nav" target="-106.3/0.1/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="0" tilt="0" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node4" copyright="" title="Entrada Oficina" tags="3-Panoramicas" longitude="" datetime="14/04/2026 15:26" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Fachada" id="Point01" pan="-213.73" tilt="-0.69" description="" url="{node2}" skinid="ht_stark_nav" target="160.6/-0.5/135.0"/>
+      <hotspot title="Oficina" id="Point02" pan="-341.1" tilt="-0.0199999" description="" url="{node5}" skinid="ht_stark_nav" target="61.4/0.6/135.0"/>
+      <hotspot title="Entrada Oficina" id="Point03" pan="-292.35" tilt="-0.25" description="" url="{node3}" skinid="ht_stark_nav" target="44.9/0.2/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="16.0834" tilt="0.099302" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node5" copyright="" title="Oficina" tags="VALIDO" longitude="" datetime="14/04/2026 15:33" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Entrada Oficina" id="Point01" pan="-128.07" tilt="-0.79" description="" url="{node4}" skinid="ht_stark_nav" target="169.5/-0.5/135.0"/>
+      <hotspot title="Entrada Oficina" id="Point02" pan="-190.58" tilt="-1.59" description="" url="{node3}" skinid="ht_stark_nav" target="128.2/-0.6/135.0"/>
+      <hotspot title="Oficina" id="Point03" pan="-348.7" tilt="-0.61" description="" url="{node6}" skinid="ht_stark_nav" target="14.0/0.5/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="0" tilt="0" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node6" copyright="" title="Oficina" tags="3-Panoramicas" longitude="" datetime="14/04/2026 15:34" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Oficina" id="Point01" pan="-166.88" tilt="-0.71" description="" url="{node5}" skinid="ht_stark_nav" target="-165.7/-0.5/135.0"/>
+      <hotspot title="Oficina" id="Point02" pan="-349.47" tilt="-1.06" description="" url="{node7}" skinid="ht_stark_nav" target="15.1/0.2/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="0" tilt="0" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node7" copyright="" title="Oficina" tags="3-Panoramicas" longitude="" datetime="14/04/2026 15:36" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Oficina" id="Point01" pan="-159.53" tilt="0.38" description="" url="{node6}" skinid="ht_stark_nav" target="-165.3/-1.2/135.0"/>
+      <hotspot title="Oficina" id="Point02" pan="-23.31" tilt="-2.91" description="" url="{node8}" skinid="ht_stark_nav" target="-79.9/0.6/135.0"/>
+      <hotspot title="Alinhamento" id="Point03" pan="-340.6" tilt="-1.89" description="" url="{node10}" skinid="ht_stark_nav" target="-120.9/-0.9/135.0"/>
+      <hotspot title="Recepção" id="Point04" pan="-294.27" tilt="-0.34" description="" url="{node11}" skinid="ht_stark_nav" target="0.0/0.0/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="0" tilt="0" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node8" copyright="" title="Oficina" tags="3-Panoramicas" longitude="" datetime="14/04/2026 15:38" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Oficina" id="Point01" pan="-259.38" tilt="-2" description="" url="{node7}" skinid="ht_stark_nav" target="140.0/-1.2/135.0"/>
+      <hotspot title="Borracharia" id="Point02" pan="-27.21" tilt="-2.45" description="" url="{node9}" skinid="ht_stark_nav" target="-59.0/0.0/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="0" tilt="0" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node9" copyright="" title="Borracharia" tags="3-Panoramicas" longitude="" datetime="14/04/2026 15:40" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Oficina" id="Point01" pan="-234.49" tilt="-3.46" description="" url="{node8}" skinid="ht_stark_nav" target="149.2/-0.3/135.0"/>
+      <hotspot title="Alinhamento" id="Point02" pan="-329" tilt="-1.96" description="" url="{node10}" skinid="ht_stark_nav" target="-30.6/-0.3/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="-121.011" tilt="-0.226308" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node10" copyright="" title="Alinhamento" tags="VALIDO" longitude="" datetime="14/04/2026 15:42" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Borracharia" id="Point01" pan="-200.79" tilt="-2.51" description="" url="{node9}" skinid="ht_stark_nav" target="-145.5/-0.5/135.0"/>
+      <hotspot title="Oficina" id="Point02" pan="-294.26" tilt="-1.49" description="" url="{node7}" skinid="ht_stark_nav" target="-157.0/-0.8/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="-41.3592" tilt="0.273919" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node11" copyright="" title="Recepção" tags="VALIDO" longitude="" datetime="14/04/2026 15:44" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Oficina" id="Point01" pan="-157.59" tilt="-2.81" description="" url="{node7}" skinid="ht_stark_nav" target="-157.3/-1.7/135.0"/>
+      <hotspot title="Recepção" id="Point02" pan="-1.91" tilt="0.18" description="" url="{node12}" skinid="ht_stark_nav" target="117.3/-0.3/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.webp" levelbias="0.400" height="2875" overlap="1" width="2875" levelingroll="0" levelingpitch="0">
+      <level predecode="0" height="2875" width="2875" preload="0"/>
+      <level predecode="0" height="1437" width="1437" preload="0"/>
+      <level predecode="0" height="718" width="718" preload="0"/>
+      <level predecode="1" height="359" width="359" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start fov="135" pan="0" tilt="0" projection="4"/>
+      <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" scaletofit="1" pan="360" fovfisheye="360" tilt="90" fovstereographic="330"/>
+    </view>
+    <userdata heading="0" info="" source="" description="" author="DEYVID BARBOSA FOTOGRAFIA" nodeid="node12" copyright="" title="Recepção" tags="3-Panoramicas" longitude="" datetime="14/04/2026 15:47" latitude="" customnodeid="" comment=""/>
+    <hotspots wordwrap="1" smoothmovement="0" height="20" width="180">
+      <label wordwrap="1" background="1" borderalpha="1" borderradius="1" textalpha="1" enabled="1" backgroundcolor="0xffffff" height="20" backgroundalpha="1" bordercolor="0x000000" width="180" textcolor="0x000000" border="1"/>
+      <polystyle handcursor="1" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" bordercolor="0x0000ff" mode="0"/>
+      <hotspot title="Recepção" id="Point01" pan="-61.04" tilt="1.07" description="" url="{node11}" skinid="ht_stark_nav" target="176.6/0.5/135.0"/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomout="0" type="mesh" zoomafterinfov="140" enabled="1" blendcolor="0x000000" blendtime="1" delay="none" zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomspeed="2" zoomin="7"/>
+    <animation animsequence="Animation01" clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" simulatemass="1" contextvr="1" hideabout="0" contextfullscreen="1" zoomcentercursor="1" sensitivity="8" lockedmouse="0" lockedkeyboard="0" lockedwheel="0" lockedkeyboardzoom="0" speedwheel="1" contextprojections="0" invertcontrol="1" invertwheel="0" rubberband="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="Stark Auto Center" tags="" description="Sejam Bem-vindos Ao Tour Virtual 360 Graus" author="" copyright="" comment=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
